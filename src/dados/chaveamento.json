@@ -1,0 +1,38 @@
+{
+  "_descricao": "Fonte de dados compartilhada do Bolão Balera 2026 - Mata-Mata. Rodada de 32 (estrutura oficial Copa 2026, jogos 73-88). Atualizado com resultados confirmados em 27/06/2026 ~23:10. Grupos A-I, K e L: ENCERRADOS. Grupo J: AO VIVO (não encerrado) -> provisório. Confrontos 'provisorio': true dependem do Grupo J e/ou da alocação oficial dos 8 melhores 3ºs colocados (tabela FIFA) — confirmar quando o bracket oficial publicar.",
+  "_geradoEm": "2026-06-27T23:10-03:00",
+  "_notas": [
+    "Grupo K encerrado: Colômbia 1º (7), Portugal 2º (5), RD Congo 3º (4 pts - classificado entre os melhores 3ºs), Uzbequistão eliminado.",
+    "Grupo L encerrado: Inglaterra 1º, Croácia 2º, Gana 3º (4 pts), Panamá eliminado.",
+    "Grupo J AO VIVO (ARG 0x0 JOR, ALG 0x0 AUT às 23:00): Argentina 1º já garantido; 2º e o 3º do grupo ainda indefinidos. Se a Argélia terminar como 3º com 4 pts, pode deslocar o Irã (3G, 8º 3º colocado atual).",
+    "RD Congo (3K) ENTRA na fase final; Coreia do Sul (3A) SAI por ora (passou a 1ª alternativa).",
+    "Alemanha x Paraguai (J74) e EUA x Bósnia (J81) reportados pela imprensa; demais pareamentos de 3ºs são uma combinação válida provisória.",
+    "J83 Portugal x Croácia: DEFINITIVO (2K e 2L confirmados)."
+  ],
+  "fases": ["Rodada de 32", "Oitavas", "Quartas", "Semifinal", "Final"],
+  "faseAtual": "Rodada de 32",
+  "jogos": [
+    { "id": 73, "fase": "Rodada de 32", "mandante": "África do Sul", "visitante": "Canadá", "slot": "2A x 2B", "brasil": false, "provisorio": false },
+    { "id": 74, "fase": "Rodada de 32", "mandante": "Alemanha", "visitante": "Paraguai", "slot": "1E x 3D", "brasil": false, "provisorio": true },
+    { "id": 75, "fase": "Rodada de 32", "mandante": "Holanda", "visitante": "Marrocos", "slot": "1F x 2C", "brasil": false, "provisorio": false },
+    { "id": 76, "fase": "Rodada de 32", "mandante": "Brasil", "visitante": "Japão", "slot": "1C x 2F", "brasil": true, "provisorio": false },
+    { "id": 77, "fase": "Rodada de 32", "mandante": "França", "visitante": "Irã", "slot": "1I x 3G", "brasil": false, "provisorio": true },
+    { "id": 78, "fase": "Rodada de 32", "mandante": "Costa do Marfim", "visitante": "Noruega", "slot": "2E x 2I", "brasil": false, "provisorio": false },
+    { "id": 79, "fase": "Rodada de 32", "mandante": "México", "visitante": "Suécia", "slot": "1A x 3F", "brasil": false, "provisorio": true },
+    { "id": 80, "fase": "Rodada de 32", "mandante": "Inglaterra", "visitante": "RD Congo", "slot": "1L x 3K", "brasil": false, "provisorio": true },
+    { "id": 81, "fase": "Rodada de 32", "mandante": "Estados Unidos", "visitante": "Bósnia e Herzegovina", "slot": "1D x 3B", "brasil": false, "provisorio": true },
+    { "id": 82, "fase": "Rodada de 32", "mandante": "Bélgica", "visitante": "Senegal", "slot": "1G x 3I", "brasil": false, "provisorio": true },
+    { "id": 83, "fase": "Rodada de 32", "mandante": "Portugal", "visitante": "Croácia", "slot": "2K x 2L", "brasil": false, "provisorio": false },
+    { "id": 84, "fase": "Rodada de 32", "mandante": "Espanha", "visitante": "Áustria", "slot": "1H x 2J", "brasil": false, "provisorio": true },
+    { "id": 85, "fase": "Rodada de 32", "mandante": "Suíça", "visitante": "Equador", "slot": "1B x 3E", "brasil": false, "provisorio": true },
+    { "id": 86, "fase": "Rodada de 32", "mandante": "Argentina", "visitante": "Cabo Verde", "slot": "1J x 2H", "brasil": false, "provisorio": false },
+    { "id": 87, "fase": "Rodada de 32", "mandante": "Colômbia", "visitante": "Gana", "slot": "1K x 3L", "brasil": false, "provisorio": true },
+    { "id": 88, "fase": "Rodada de 32", "mandante": "Austrália", "visitante": "Egito", "slot": "2D x 2G", "brasil": false, "provisorio": false }
+  ],
+  "classificados": {
+    "primeiros": ["México", "Suíça", "Brasil", "Estados Unidos", "Alemanha", "Holanda", "Bélgica", "Espanha", "França", "Argentina", "Colômbia", "Inglaterra"],
+    "segundos": ["África do Sul", "Canadá", "Marrocos", "Austrália", "Costa do Marfim", "Japão", "Egito", "Cabo Verde", "Noruega", "Áustria", "Portugal", "Croácia"],
+    "terceiros": ["Paraguai", "Irã", "Suécia", "RD Congo", "Bósnia e Herzegovina", "Senegal", "Equador", "Gana"],
+    "alternativos_3o": ["Coreia do Sul", "Argélia"]
+  }
+}
