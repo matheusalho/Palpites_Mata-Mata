@@ -1,12 +1,9 @@
 {
-  "_descricao": "Fonte de dados compartilhada do Bolão Balera 2026 - Mata-Mata. Rodada de 32 (estrutura oficial Copa 2026, jogos 73-88). TODOS os 12 grupos ENCERRADOS (28/06/2026). Os 32 classificados estão definidos. 13 dos 16 confrontos estão confirmados/forçados; 3 confrontos têm os TIMES definidos mas o pareamento (vencedor x 3º) depende da tabela oficial da FIFA (Anexo C) — marcados como provisorio:true para conferência.",
-  "_geradoEm": "2026-06-28T00:30-03:00",
+  "_descricao": "Fonte de dados compartilhada do Bolão Balera 2026 - Mata-Mata. Rodada de 32 (16-avos) OFICIAL E COMPLETA — todos os 16 confrontos confirmados (fonte: ge.globo, 28/06/2026). Os 12 grupos encerraram; 8 melhores 3ºs: grupos B, D, E, F, I, J, K, L. Para avançar de fase (Oitavas etc.), edite este arquivo com os novos confrontos e rode regenerar.py.",
+  "_geradoEm": "2026-06-28T01:30-03:00",
   "_notas": [
-    "Grupo J encerrado (Argentina 3x1 Jordânia; Áustria 3x3 Argélia): Argentina 1º (9), Áustria 2º (4, saldo 0), Argélia 3º (4, saldo -2), Jordânia eliminada.",
-    "Argélia (3J, 4 pts) classificou entre os 8 melhores 3ºs e ELIMINOU o Irã (3G, 3 pts).",
-    "8 melhores 3ºs (grupos): B, D, E, F, I, J, K, L. Fora: Irã (G) e Coreia do Sul (A).",
-    "Confirmados pela imprensa/forçados pela regra: Alemanha×Paraguai, EUA×Bósnia, Portugal×Croácia, Colômbia×Gana, França×Suécia, Inglaterra×RD Congo (+ todos os jogos sem 3º colocado).",
-    "A CONFERIR (pareamento oficial dos 3ºs): J79 México×?, J82 Bélgica×?, J85 Suíça×? — os 3 times são Equador (3E), Senegal (3I) e Argélia (3J), mas a distribuição exata segue a tabela FIFA."
+    "Chaveamento oficial confirmado: México×Equador, Bélgica×Senegal, Suíça×Argélia (pareamentos dos 3ºs definidos pela tabela FIFA). Irã e Coreia do Sul ficaram de fora.",
+    "Oitavas (referência ge.globo): O1=venc.J74 x venc.J77; O2=venc.J73 x venc.J75; O3=venc.J83 x venc.J84; O4=venc.J81 x venc.J82; O5=venc.J76 x venc.J78; O6=venc.J79 x venc.J80; O7=venc.J86 x venc.J88; O8=venc.J85 x venc.J87."
   ],
   "fases": ["Rodada de 32", "Oitavas", "Quartas", "Semifinal", "Final"],
   "faseAtual": "Rodada de 32",
@@ -17,13 +14,13 @@
     { "id": 76, "fase": "Rodada de 32", "mandante": "Brasil", "visitante": "Japão", "slot": "1C x 2F", "brasil": true, "provisorio": false },
     { "id": 77, "fase": "Rodada de 32", "mandante": "França", "visitante": "Suécia", "slot": "1I x 3F", "brasil": false, "provisorio": false },
     { "id": 78, "fase": "Rodada de 32", "mandante": "Costa do Marfim", "visitante": "Noruega", "slot": "2E x 2I", "brasil": false, "provisorio": false },
-    { "id": 79, "fase": "Rodada de 32", "mandante": "México", "visitante": "Senegal", "slot": "1A x 3(E/I/J)", "brasil": false, "provisorio": true },
+    { "id": 79, "fase": "Rodada de 32", "mandante": "México", "visitante": "Equador", "slot": "1A x 3E", "brasil": false, "provisorio": false },
     { "id": 80, "fase": "Rodada de 32", "mandante": "Inglaterra", "visitante": "RD Congo", "slot": "1L x 3K", "brasil": false, "provisorio": false },
     { "id": 81, "fase": "Rodada de 32", "mandante": "Estados Unidos", "visitante": "Bósnia e Herzegovina", "slot": "1D x 3B", "brasil": false, "provisorio": false },
-    { "id": 82, "fase": "Rodada de 32", "mandante": "Bélgica", "visitante": "Argélia", "slot": "1G x 3(E/I/J)", "brasil": false, "provisorio": true },
+    { "id": 82, "fase": "Rodada de 32", "mandante": "Bélgica", "visitante": "Senegal", "slot": "1G x 3I", "brasil": false, "provisorio": false },
     { "id": 83, "fase": "Rodada de 32", "mandante": "Portugal", "visitante": "Croácia", "slot": "2K x 2L", "brasil": false, "provisorio": false },
     { "id": 84, "fase": "Rodada de 32", "mandante": "Espanha", "visitante": "Áustria", "slot": "1H x 2J", "brasil": false, "provisorio": false },
-    { "id": 85, "fase": "Rodada de 32", "mandante": "Suíça", "visitante": "Equador", "slot": "1B x 3(E/I/J)", "brasil": false, "provisorio": true },
+    { "id": 85, "fase": "Rodada de 32", "mandante": "Suíça", "visitante": "Argélia", "slot": "1B x 3J", "brasil": false, "provisorio": false },
     { "id": 86, "fase": "Rodada de 32", "mandante": "Argentina", "visitante": "Cabo Verde", "slot": "1J x 2H", "brasil": false, "provisorio": false },
     { "id": 87, "fase": "Rodada de 32", "mandante": "Colômbia", "visitante": "Gana", "slot": "1K x 3L", "brasil": false, "provisorio": false },
     { "id": 88, "fase": "Rodada de 32", "mandante": "Austrália", "visitante": "Egito", "slot": "2D x 2G", "brasil": false, "provisorio": false }
@@ -31,7 +28,7 @@
   "classificados": {
     "primeiros": ["México", "Suíça", "Brasil", "Estados Unidos", "Alemanha", "Holanda", "Bélgica", "Espanha", "França", "Argentina", "Colômbia", "Inglaterra"],
     "segundos": ["África do Sul", "Canadá", "Marrocos", "Austrália", "Costa do Marfim", "Japão", "Egito", "Cabo Verde", "Noruega", "Áustria", "Portugal", "Croácia"],
-    "terceiros": ["Paraguai", "Suécia", "Senegal", "RD Congo", "Bósnia e Herzegovina", "Argélia", "Equador", "Gana"],
+    "terceiros": ["Paraguai", "Suécia", "Equador", "RD Congo", "Bósnia e Herzegovina", "Senegal", "Argélia", "Gana"],
     "alternativos_3o": ["Irã", "Coreia do Sul"]
   }
 }
